@@ -1,0 +1,4 @@
+num_traj=2
+desired_jumps=10
+window=5
+embedding_dimension=64

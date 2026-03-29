@@ -1,0 +1,12 @@
+Metric,Your Graph,Biological Network,Small-World Network,Medium Social Network
+Nodes,100.0,100.0,100.0,100.0
+Edges,236.0,200.0,200.0,250.0
+Density,0.04767676767676768,0.04,0.04,0.051
+Avg Degree,4.72,4.0,4.0,5.0
+Max Degree,10.0,20.0,8.0,25.0
+Clustering Coefficient,0.13975396825396819,0.25,0.4,0.35
+Transitivity,0.13986679352997144,0.15,0.3,0.18
+Avg Path Length,4.361818181818182,4.0,3.2,3.2
+Diameter,11.0,10.0,7.0,8.0
+Radius,6.0,5.0,4.0,4.0
+Degree Assortativity,-0.11176388981041813,-0.2,0.0,0.15

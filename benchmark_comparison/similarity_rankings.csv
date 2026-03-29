@@ -1,0 +1,8 @@
+Network,Similarity,Type
+Biological Network,77.34344553778918,Biological
+Small-World Network,66.34030709284848,Random Model
+Medium Social Network,62.14810427348822,Social
+Erdos-Renyi Random,61.94339486367208,Random Model
+Infrastructure Network,61.050026391191956,Infrastructure
+Scale-Free Network,57.11391057013484,Random Model
+Small Social Network,51.20858292840557,Social

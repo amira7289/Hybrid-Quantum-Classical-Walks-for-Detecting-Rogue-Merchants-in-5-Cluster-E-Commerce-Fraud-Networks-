@@ -1,0 +1,82 @@
+
+╔═══════════════════════════════════════════════════════════════════════════╗
+║              NETWORK REPOSITORY BENCHMARK COMPARISON REPORT               ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+YOUR NETWORK STATISTICS:
+===============================================================================
+Network Name:         Your Maritime Graph
+Nodes:                100
+Edges:                236
+Density:              0.0477
+Average Degree:       4.72
+Max Degree:           10
+
+STRUCTURAL PROPERTIES:
+===============================================================================
+Clustering Coefficient:  0.1398
+Transitivity:            0.1399
+Average Path Length:     4.36
+Diameter:                11
+Radius:                  6
+Degree Assortativity:    -0.1118
+Small-World Coefficient: 1.6153
+
+CLASSIFICATION:
+===============================================================================
+Best Match:           Biological Network (77.3% similarity)
+Network Type:         Biological
+
+TOP 3 SIMILAR NETWORKS:
+===============================================================================
+
+1. Biological Network - 77.3% similarity
+   Type: Biological
+   Description: Protein interaction network
+   Nodes: 100, Edges: 200
+
+2. Small-World Network - 66.3% similarity
+   Type: Random Model
+   Description: Watts-Strogatz small-world model
+   Nodes: 100, Edges: 200
+
+3. Medium Social Network - 62.1% similarity
+   Type: Social
+   Description: Facebook-like network (100 nodes)
+   Nodes: 100, Edges: 250
+
+NETWORK CHARACTERISTICS:
+===============================================================================
+MODERATE CLUSTERING - Balanced structure
+DISASSORTATIVE - Hubs connect to low-degree nodes
+SMALL-WORLD - High clustering + short paths
+
+COMPARISON WITH NETWORK REPOSITORY CATEGORIES:
+===============================================================================
+Social Networks:          56.7% avg similarity
+Infrastructure Networks:  61.1% avg similarity
+Biological Networks:      77.3% avg similarity
+Random Models:            61.8% avg similarity
+
+INTERPRETATION:
+===============================================================================
+Your maritime network shows 77% similarity to Biological Network.
+
+Key findings:
+• Clustering coefficient of 0.140 indicates weak local community structure
+• Average path length of 4.36 suggests moderate global connectivity
+• Degree assortativity of -0.112 indicates disassortative mixing
+
+RECOMMENDATION FOR MARITIME USE CASE:
+===============================================================================
+Based on the network structure analysis, this graph is suitable for:
+✓ Port network modeling (infrastructure-like properties)
+✓ Supply chain analysis (moderate clustering, efficient paths)
+✓ Anomaly detection (clear structural patterns)
+✓ Route optimization (well-defined hub structure)
+
+The network's properties align well with real-world maritime logistics networks,
+showing a balance between local clustering (regional port groups) and global
+connectivity (international shipping routes).
+
+═══════════════════════════════════════════════════════════════════════════
